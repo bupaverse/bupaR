@@ -37,7 +37,7 @@ fix_resource_inconsistencies(
 
 \item{overwrite_missings}{If events are missing, overwrite the resource if other events within activity instance are performed by single resource. Default FALSE.}
 
-\item{detected_problems}{If available, the problems detected that need to be fixed. If not available, the function detect_resource_inconsistenties will be called.}
+\item{detected_problems}{If available, the problems detected that need to be fixed. If not available, the function detect_resource_inconsistencies will be called.}
 
 \item{details}{Show details}
 }

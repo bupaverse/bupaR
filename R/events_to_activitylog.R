@@ -12,7 +12,7 @@
 #' @param lifecycle_id If eventlog is data.frame, the life cycle classifier of the event log.
 #' @param timestamp If eventlog is data.frame, the timestamp of the event log. Should refer to a Date or POSIXct field.
 #' @param resource_id If eventlog is data.frame, the resource identifier of the event log. A character vector containing variable names of length 1 or more.
-#' @param ... Additional argments, i.e. for fixing resource inconsistencies
+#' @param ... Additional arguments, i.e. for fixing resource inconsistencies
 #' @importFrom stringr str_subset
 #' @importFrom lifecycle deprecate_warn
 #'
