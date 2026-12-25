@@ -16,7 +16,7 @@ activitylog(activitylog, case_id, activity_id, resource_id, timestamps, order)
 
 \item{resource_id}{The resource identifier of the activity log. A character vector containing variable names of length 1 or more.}
 
-\item{timestamps}{The columns with timestamps refering to different lifecycle events. A character vector of 1 or more.
+\item{timestamps}{The columns with timestamps referring to different lifecycle events. A character vector of 1 or more.
 These should have one of the following names: "schedule","assign","reassign","start","suspend","resume","abort_activity","abort_case","complete","manualskip","autoskip".
 These columns should be of the Date or POSIXct class.}
 

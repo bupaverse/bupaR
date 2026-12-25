@@ -6,7 +6,7 @@
 #' @param eventlog Event log object
 #' @param filter_condition Condition that is used to extract a subset of the activity log prior to the application of the function
 #' @param overwrite_missings If events are missing, overwrite the resource if other events within activity instance are performed by single resource. Default FALSE.
-#' @param detected_problems If available, the problems detected that need to be fixed. If not available, the function detect_resource_inconsistenties will be called.
+#' @param detected_problems If available, the problems detected that need to be fixed. If not available, the function detect_resource_inconsistencies will be called.
 #' @param details Show details
 #' @export
 #'
@@ -90,7 +90,7 @@ fix_resource_inconsistencies.eventlog <- function(eventlog, filter_condition = N
 			inconsistencies %>%
 				unite(new_resource, to_merge, sep = " - ", remove = T) -> new_names
 		}
-		message("Inconsistencies solved succesfully.")
+		message("Inconsistencies solved successfully.")
 		# join to eventlog and remap
 		eventlog %>%
 			as.data.frame() %>%
